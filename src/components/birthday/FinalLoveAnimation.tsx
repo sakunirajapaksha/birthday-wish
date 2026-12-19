@@ -433,7 +433,7 @@ export default function FinalLoveAnimation() {
 
         <div className="mt-6 flex items-center justify-center gap-2 font-bold text-rose-500">
           <Heart size={18} fill="currentColor" />
-          Forever Your Sudu Mahaththaya ❤️
+          Forever Your Sudu❤️
           <Heart size={18} fill="currentColor" />
         </div>
 
