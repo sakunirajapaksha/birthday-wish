@@ -179,6 +179,33 @@ if (showBirthday) {
 
 
 
+{/* ==================== CUTE STAR COLLECTION INSTRUCTION ==================== */}
+<motion.div
+  initial={{ opacity: 0, y: 15, scale: 0.9 }}
+  animate={{ opacity: 1, y: 0, scale: 1 }}
+  transition={{ duration: 0.7 }}
+  className="absolute left-1/2 top-5 z-20 w-[85%] max-w-xs -translate-x-1/2 rounded-2xl border border-white/90 bg-white/85 px-4 py-3 text-center shadow-lg backdrop-blur-md"
+>
+  <motion.div
+    animate={{ rotate: [0, -10, 10, 0] }}
+    transition={{ duration: 2, repeat: Infinity }}
+    className="absolute -right-2 -top-3 text-2xl"
+  >
+    ✨
+  </motion.div>
+
+  <p className="text-sm font-black text-[#527895]">
+    Psst... A Little Mission! 💌
+  </p>
+
+  <p className="mt-1 text-xs leading-5 text-[#887C70]">
+    Want to move forward?
+    <br />
+    Tap the <span className="font-bold text-amber-500">5 magical stars ⭐</span>
+    {" "}to unlock your next surprise!
+  </p>
+</motion.div>
+
 {/* ==================== ALL STARS COLLECTED ==================== */}
 
 {collectedStars.length === 5 && (
